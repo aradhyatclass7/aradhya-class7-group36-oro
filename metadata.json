@@ -1,0 +1,6 @@
+{
+  "name": "Dayline",
+  "description": "A calm, focused daily planner for organizing top priorities, tasks, time blocks, and notes in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
